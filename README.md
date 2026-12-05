@@ -84,10 +84,6 @@ Nước ăn quan ngay (ô 8 thuận) dẫn đầu khi chỉ nhìn 1 nước. T�
 
 Lưu ý: đây là kết quả theo đúng bộ luật trên. Đổi luật (ví dụ thêm "quan non") có thể cho kết quả khác. Đây cũng không phải lời giải trọn vẹn của trò chơi.
 
-## Trích dẫn
-
-> Ngạn (nganj) (2026). *Bản chất toán học đằng sau Ô ăn quan: mô phỏng và phân tích minimax.* Mã nguồn: https://github.com/…
-
 ## Giấy phép
 
 MIT. Xem file `LICENSE`.
